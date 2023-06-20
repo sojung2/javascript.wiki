@@ -41,8 +41,8 @@ css의 변수명을 통해서 이벤트 변경
     if(H1.className === clickedClass){
 	h1.className = “”;}else{
 	h1.className = clickedClass;
-} 
-}
+    } 
+    }
     h1.addEventListener(“click”.handleTitleClick);
 
      In css
