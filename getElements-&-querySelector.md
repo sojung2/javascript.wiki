@@ -31,27 +31,27 @@ Ex) Onclick -> click 으로 사용
 js로 직접적으로 css를 변경하지 않고 css를 통해 변경하도록 하는 것이 더 좋은 방법. 
 css의 변수명을 통해서 이벤트 변경 
 
-`In js`
-`Const h1 = document.querySelector(“div.hello”);`
+    In js
+    Const h1 = document.querySelector(“div.hello”);
 
-`Function handleTitleClick(){`
-`Const clickedClass = “clicked”;`
-`// 변수를 이용해서 오류 줄이기. `
-`변수에 저장해서 사용하는 방법이 더 안정적`
- `if(H1.className === clickedClass){`
-	`h1.className = “”;}else{`
-	`h1.className = clickedClass;`
-`} `
-`}`
-`h1.addEventListener(“click”.handleTitleClick);`
+    Function handleTitleClick(){
+    Const clickedClass = “clicked”;
+    // 변수를 이용해서 오류 줄이기. 
+    변수에 저장해서 사용하는 방법이 더 안정적
+    if(H1.className === clickedClass){
+	h1.className = “”;}else{
+	h1.className = clickedClass;
+} 
+}
+    h1.addEventListener(“click”.handleTitleClick);
 
-`In css`
-`H1{`
-`Color : blue;`
-`}`
-`.clicked{`
-`Color: red;`
-`}`
+     In css
+     H1{
+    Color : blue;
+     }
+     .clicked{
+    Color: red;
+    }
 
 ===  > 값이 같은지 확인 
 = > 값을 변경\
